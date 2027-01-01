@@ -24,6 +24,7 @@
       </div>
     </div>
     <script>
+
       var container = document.querySelector("#unity-container");
       var canvas = document.querySelector("#unity-canvas");
       var loadingBar = document.querySelector("#unity-loading-bar");
@@ -56,13 +57,13 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/Build.loader.js";
+      var loaderUrl = buildUrl + "/export1.loader.js";
       var config = {
-        dataUrl: buildUrl + "/Build.data",
-        frameworkUrl: buildUrl + "/Build.framework.js",
-        codeUrl: buildUrl + "/Build.wasm",
+        dataUrl: buildUrl + "/export1.data.br",
+        frameworkUrl: buildUrl + "/export1.framework.js.br",
+        codeUrl: buildUrl + "/export1.wasm.br",
         streamingAssetsUrl: "StreamingAssets",
-        companyName: "EveilLeJeu",
+        companyName: "Eveil Le Jeu",
         productName: "Eveil",
         productVersion: "1.0",
         showBanner: unityShowBanner,
@@ -78,12 +79,12 @@
       if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
         // Mobile device style: fill the whole browser client area with the game canvas:
 
-        var meta = document.createElement('meta');
-        meta.name = 'viewport';
-        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
-        document.getElementsByTagName('head')[0].appendChild(meta);
-        container.className = "unity-mobile";
-        canvas.className = "unity-mobile";
+        //var meta = document.createElement('meta');
+        //meta.name = 'viewport';
+        //meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
+        //document.getElementsByTagName('head')[0].appendChild(meta);
+        //container.className = "unity-mobile";
+        //canvas.className = "unity-mobile";
 
         // To lower canvas resolution on mobile devices to gain some
         // performance, uncomment the following line:
@@ -119,4 +120,3 @@
     </script>
   </body>
 </html>
-
